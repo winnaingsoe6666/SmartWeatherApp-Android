@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/build
+/captures
+.externalNativeBuild
+.cxx
+/app/build
+
+# IDE files
+.idea/
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+
+# Build files
+build/
+*.apk
+*.aab
+
+# Keystore files (VERY IMPORTANT)
+*.jks
+*.keystore
+
+# Mac files
+.DS_Store
+
+# Other
+/misc/
+
